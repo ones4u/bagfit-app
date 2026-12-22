@@ -1,0 +1,2058 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewIntervalDays": 120,
+  "disclaimer": {
+    "en": "Independent app. Not affiliated with or endorsed by any airline. Rules change — confirm with your airline before you fly. Dimensions are compared after sorting the three sides; airlines publish sizes in different orders.",
+    "ko": "독립 앱으로 어떤 항공사와도 제휴·보증 관계가 없습니다. 규정은 바뀔 수 있으니 출발 전 항공사에서 확인하세요. 세 변을 정렬해 비교하며, 항공사마다 표기 순서가 다릅니다."
+  },
+  "airlines": [
+    {
+      "id": "ryanair",
+      "name": "Ryanair",
+      "nameKo": "라이언에어",
+      "iata": "FR",
+      "type": "lcc",
+      "regions": [
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Ryanair Help Centre — Ryanair's Bag Policy",
+          "url": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Personal bag 40×30×20 cm (under seat) incl. in all fares",
+        "freeKo": "개인 가방 40×30×20 cm(좌석 아래) 모든 운임 포함"
+      },
+      "tiers": [
+        {
+          "id": "basic",
+          "label": "Basic fare",
+          "labelKo": "기본 운임",
+          "items": [
+            {
+              "slot": "personal",
+              "label": "Small personal bag (under seat)",
+              "labelKo": "개인 가방 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "No weight limit stated for the personal bag; it must fit under the seat.",
+              "noteKo": "개인 가방 무게 제한은 안내되어 있지 않으며 좌석 아래에 들어가야 합니다."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [
+            {
+              "id": "priority",
+              "label": "Priority & 2 Cabin Bags",
+              "labelKo": "Priority & 2 Cabin Bags",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "note": "Adds a 10 kg 55×40×20 cm bag in the overhead locker.",
+              "noteKo": "10 kg 55×40×20 cm 가방을 선반에 추가 허용."
+            }
+          ],
+          "checkedBags": [
+            {
+              "label": "10 kg check-in bag",
+              "labelKo": "10 kg 위탁 수하물",
+              "maxKg": 10,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "Drop at bag-drop before security.",
+              "noteKo": "보안검색 전 카운터에 부탁."
+            },
+            {
+              "label": "20 kg check-in bag (up to 3)",
+              "labelKo": "20 kg 위탁 수하물 (최대 3개)",
+              "maxKg": 20,
+              "maxPieces": 3,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "",
+              "noteKo": ""
+            },
+            {
+              "label": "23 kg check-in bag (up to 1)",
+              "labelKo": "23 kg 위탁 수하물 (최대 1개)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "All fares include one small personal bag (40×30×20 cm) that must fit under the seat in front of you.",
+          "notesKo": "모든 운임에 개인 가방(40×30×20 cm) 1개가 포함되며 앞좌석 아래에 들어가야 합니다."
+        },
+        {
+          "id": "priority",
+          "label": "Priority & 2 Cabin Bags",
+          "labelKo": "Priority & 2 Cabin Bags",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "10 kg cabin bag (overhead locker)",
+              "labelKo": "10 kg 기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "note": "Stored in the overhead locker; priority boarding included.",
+              "noteKo": "기내 선반 보관, 우선 탑승 포함."
+            },
+            {
+              "slot": "personal",
+              "label": "Small personal bag (under seat)",
+              "labelKo": "개인 가방 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "10 kg check-in bag",
+              "labelKo": "10 kg 위탁 수하물",
+              "maxKg": 10,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "",
+              "noteKo": ""
+            },
+            {
+              "label": "20 kg check-in bag (up to 3)",
+              "labelKo": "20 kg 위탁 수하물 (최대 3개)",
+              "maxKg": 20,
+              "maxPieces": 3,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "",
+              "noteKo": ""
+            },
+            {
+              "label": "23 kg check-in bag (up to 1)",
+              "labelKo": "23 kg 위탁 수하물 (최대 1개)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "Priority & 2 Cabin Bags includes the small personal bag plus a 10 kg 55×40×20 cm cabin bag.",
+          "notesKo": "Priority & 2 Cabin Bags에는 개인 가방 + 10 kg 55×40×20 cm 기내 가방이 포함됩니다."
+        }
+      ],
+      "globalNotes": "Infants have no cabin bag allowance but may bring a 5 kg baby bag (45×35×20 cm) and two baby equipment items free.",
+      "globalNotesKo": "유아는 기내 가방 허용량이 없으며 5 kg 아기 가방(45×35×20 cm)과 유아용품 2개를 무료로 가져갈 수 있습니다."
+    },
+    {
+      "id": "easyjet",
+      "name": "easyJet",
+      "nameKo": "이지젯",
+      "iata": "U2",
+      "type": "lcc",
+      "regions": [
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "easyJet — Cabin bags",
+          "url": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "easyJet — Hold luggage",
+          "url": "https://www.easyjet.com/en/help/baggage/hold-luggage",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Small cabin bag 45×36×20 cm, up to 15 kg (under seat)",
+        "freeKo": "소형 기내 가방 45×36×20 cm, 최대 15 kg (좌석 아래)"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "label": "Standard fare",
+          "labelKo": "일반 운임",
+          "items": [
+            {
+              "slot": "personal",
+              "label": "Small under-seat cabin bag",
+              "labelKo": "소형 좌석 아래 기내 가방",
+              "maxCm": [
+                45,
+                36,
+                20
+              ],
+              "maxKg": 15,
+              "underSeat": true,
+              "dimsIncludeWheels": true,
+              "note": "Includes handles and wheels; max 15 kg and you must be able to lift it.",
+              "noteKo": "손잡이·바퀴 포함, 최대 15 kg이며 직접 들 수 있어야 합니다."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [
+            {
+              "id": "large",
+              "label": "Large cabin bag 56×45×25 cm (book online)",
+              "labelKo": "대형 기내 가방 56×45×25 cm (온라인 예약)",
+              "maxCm": [
+                56,
+                45,
+                25
+              ],
+              "maxKg": 15,
+              "note": "Includes Speedy Boarding. Gate price £60 if not booked.",
+              "noteKo": "Speedy Boarding 포함. 예약 없이 게이트에서 £60."
+            }
+          ],
+          "checkedBags": [
+            {
+              "label": "15 kg hold bag",
+              "labelKo": "15 kg 위탁 수하물",
+              "maxKg": 15,
+              "maxPieces": 1,
+              "maxSumCm": 275,
+              "included": false,
+              "note": "Paid add-on; up to 3 hold bags per customer; max 32 kg per bag.",
+              "noteKo": "유료 추가, 1인 최대 3개, 가방당 최대 32 kg."
+            },
+            {
+              "label": "23 kg hold bag",
+              "labelKo": "23 kg 위탁 수하물",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 275,
+              "included": false,
+              "note": "Paid add-on; up to 3 hold bags; max 32 kg per bag; weight can be pooled on the same booking.",
+              "noteKo": "유료 추가, 최대 3개, 가방당 최대 32 kg, 같은 예약 내 무게 합산 가능."
+            }
+          ],
+          "notes": "Every customer can bring one small under-seat cabin bag (45×36×20 cm, max 15 kg) for free.",
+          "notesKo": "모든 승객에게 소형 기내 가방(45×36×20 cm, 최대 15 kg) 1개가 무료로 제공됩니다."
+        },
+        {
+          "id": "large",
+          "label": "With large cabin bag (booked / Inclusive Plus / easyJet Plus)",
+          "labelKo": "대형 기내 가방 포함 (예약·Inclusive Plus·Plus 회원)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Large cabin bag (overhead locker)",
+              "labelKo": "대형 기내 가방 (선반)",
+              "maxCm": [
+                56,
+                45,
+                25
+              ],
+              "maxKg": 15,
+              "underSeat": false,
+              "dimsIncludeWheels": true
+            },
+            {
+              "slot": "personal",
+              "label": "Small under-seat cabin bag",
+              "labelKo": "소형 좌석 아래 기내 가방",
+              "maxCm": [
+                45,
+                36,
+                20
+              ],
+              "maxKg": 15,
+              "underSeat": true,
+              "dimsIncludeWheels": true
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "15 kg hold bag",
+              "labelKo": "15 kg 위탁 수하물",
+              "maxKg": 15,
+              "maxPieces": 1,
+              "maxSumCm": 275,
+              "included": false,
+              "note": "Paid add-on; up to 3 hold bags per customer.",
+              "noteKo": "유료 추가, 최대 3개."
+            },
+            {
+              "label": "23 kg hold bag",
+              "labelKo": "23 kg 위탁 수하물",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 275,
+              "included": false,
+              "note": "Paid add-on; up to 3 hold bags per customer.",
+              "noteKo": "유료 추가, 최대 3개."
+            }
+          ],
+          "notes": "Maximum two cabin bags per person: one small bag plus one large bag (56×45×25 cm, max 15 kg) when booked or included with a fare/membership.",
+          "notesKo": "1인 최대 2개: 소형 1개 + 예약·운임·회원 혜택으로 포함된 대형 가방(56×45×25 cm, 최대 15 kg) 1개."
+        }
+      ],
+      "globalNotes": "Large cabin bag brought to the gate without booking costs £60. Bag sizing tool exists in the iOS app (guide only).",
+      "globalNotesKo": "대형 기내 가방을 예약 없이 게이트로 가져오면 £60이 부과됩니다. iOS 앱에 가방 크기 측정 도구가 있으나 참고용입니다."
+    },
+    {
+      "id": "wizzair",
+      "name": "Wizz Air",
+      "nameKo": "위즈에어",
+      "iata": "W6",
+      "type": "lcc",
+      "regions": [
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Wizz Air — Baggage allowance",
+          "url": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Wizz Air — WIZZ Priority",
+          "url": "https://www.wizzair.com/en-gb/information-and-services/wizz-services/wizz-priority",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on bag 40×30×20 cm, max 10 kg (under seat)",
+        "freeKo": "캐리어온 가방 40×30×20 cm, 최대 10 kg (좌석 아래)"
+      },
+      "tiers": [
+        {
+          "id": "basic",
+          "label": "Basic fare",
+          "labelKo": "기본 운임",
+          "items": [
+            {
+              "slot": "personal",
+              "label": "Free carry-on bag (under seat)",
+              "labelKo": "무료 캐리어온 가방 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": true,
+              "note": "Size excludes handles/wheels, but wheels may add at most 5 cm.",
+              "noteKo": "크기는 손잡이·바퀴 제외이며 바퀴는 최대 5 cm까지 더해질 수 있습니다."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [
+            {
+              "id": "priority",
+              "label": "WIZZ Priority — add trolley bag",
+              "labelKo": "WIZZ Priority — 트롤리 가방 추가",
+              "maxCm": [
+                55,
+                40,
+                23
+              ],
+              "maxKg": 10,
+              "note": "Guaranteed overhead space; price €10–€60 online, €65–€75 at airport.",
+              "noteKo": "선반 공간 보장, 온라인 €10–€60, 공항 €65–€75."
+            }
+          ],
+          "checkedBags": [
+            {
+              "label": "10 kg checked bag",
+              "labelKo": "10 kg 위탁 수하물",
+              "maxKg": 10,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Max size 149×119×171 cm; up to 6 checked bags per passenger.",
+              "noteKo": "최대 크기 149×119×171 cm, 1인 최대 6개."
+            },
+            {
+              "label": "20 kg checked bag",
+              "labelKo": "20 kg 위탁 수하물",
+              "maxKg": 20,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Max size 149×119×171 cm.",
+              "noteKo": "최대 크기 149×119×171 cm."
+            },
+            {
+              "label": "26 kg checked bag",
+              "labelKo": "26 kg 위탁 수하물",
+              "maxKg": 26,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Max size 149×119×171 cm.",
+              "noteKo": "최대 크기 149×119×171 cm."
+            },
+            {
+              "label": "32 kg checked bag",
+              "labelKo": "32 kg 위탁 수하물",
+              "maxKg": 32,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Max size 149×119×171 cm.",
+              "noteKo": "최대 크기 149×119×171 cm."
+            }
+          ],
+          "notes": "Every passenger gets one free carry-on bag (40×30×20 cm, max 10 kg) that must fit under the seat.",
+          "notesKo": "모든 승객에게 무료 캐리어온 가방(40×30×20 cm, 최대 10 kg) 1개가 제공되고 좌석 아래에 들어가야 합니다."
+        },
+        {
+          "id": "priority",
+          "label": "With WIZZ Priority (carry-on + trolley)",
+          "labelKo": "WIZZ Priority 포함 (캐리어온 + 트롤리)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Trolley bag (overhead compartment)",
+              "labelKo": "트롤리 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                23
+              ],
+              "maxKg": 10,
+              "underSeat": false
+            },
+            {
+              "slot": "personal",
+              "label": "Carry-on bag (under seat)",
+              "labelKo": "캐리어온 가방 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "10/20/26/32 kg checked bag",
+              "labelKo": "10/20/26/32 kg 위탁 수하물",
+              "maxKg": 32,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Sizes 149×119×171 cm; choose weight at booking.",
+              "noteKo": "크기 149×119×171 cm, 예약 시 무게 선택."
+            }
+          ],
+          "notes": "WIZZ Priority allows a 10 kg 55×40×23 cm trolley bag in addition to the free 40×30×20 cm carry-on bag.",
+          "notesKo": "WIZZ Priority를 추가하면 무료 캐리어온(40×30×20 cm) 외에 10 kg 55×40×23 cm 트롤리 가방을 기내에 가져갈 수 있습니다."
+        }
+      ],
+      "globalNotes": "Checked bag options 10/20/26/32 kg, max dimensions 149×119×171 cm, up to 6 bags per passenger.",
+      "globalNotesKo": "위탁 수하물은 10/20/26/32 kg 중 선택, 최대 크기 149×119×171 cm, 1인 최대 6개."
+    },
+    {
+      "id": "koreanair",
+      "name": "Korean Air",
+      "nameKo": "대한항공",
+      "iata": "KE",
+      "type": "fsc",
+      "regions": [
+        "asia",
+        "north-america",
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Korean Air — Carry-on baggage",
+          "url": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Korean Air — Free baggage allowance (checked)",
+          "url": "https://www.koreanair.com/contents/plan-your-travel/baggage/checked-baggage",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "1 carry-on 55×40×20 cm + 1 personal 40×30×15 cm, total 10 kg",
+        "freeKo": "기내 가방 55×40×20 cm 1개 + 개인 물품 40×30×15 cm 1개, 합산 10 kg"
+      },
+      "tiers": [
+        {
+          "id": "economy",
+          "label": "Economy / Premium",
+          "labelKo": "일반석 / 프리미엄",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead bin)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "note": "Total 115 cm or 55×40×20 cm including handles and wheels.",
+              "noteKo": "손잡이·바퀴 포함 3변 합 115 cm 또는 55×40×20 cm."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                15
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "One laptop, briefcase or handbag.",
+              "noteKo": "노트북·서류가방·핸드백 중 1개."
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Economy: 1 bag 23 kg (International excl. Americas)",
+              "labelKo": "일반석: 23 kg 1개 (미주 제외 국제선)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Saver and other Economy fares: 1 bag 23 kg. Size 158 cm incl. handles and wheels.",
+              "noteKo": "세이버 포함 일반석 1개 23 kg. 손잡이·바퀴 포함 158 cm."
+            },
+            {
+              "label": "Economy: 2 bags 23 kg each (to/from Americas, non-Saver)",
+              "labelKo": "일반석: 23 kg 2개 (미주 출도착, 세이버 제외)",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Economy Saver to/from the Americas: 1 bag 23 kg only.",
+              "noteKo": "미주 출도착 일반석 세이버는 23 kg 1개만."
+            }
+          ],
+          "notes": "One carry-on bag plus one personal item, total weight not exceeding 10 kg.",
+          "notesKo": "기내 가방 1개 + 개인 물품 1개, 합산 10 kg 이하."
+        },
+        {
+          "id": "prestige",
+          "label": "First / Prestige",
+          "labelKo": "일등석 / 프레스티지",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag ×2 (overhead bin)",
+              "labelKo": "기내 가방 2개 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 18,
+              "underSeat": false,
+              "note": "Two bags, total 18 kg, each within 55×40×20 cm (115 cm).",
+              "noteKo": "2개 합산 18 kg, 각각 55×40×20 cm(115 cm) 이내."
+            }
+          ],
+          "combinedMaxKg": 18,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Prestige: 2 bags 32 kg each",
+              "labelKo": "프레스티지: 32 kg 2개",
+              "maxKg": 32,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            },
+            {
+              "label": "First: 3 bags 32 kg each",
+              "labelKo": "일등석: 32 kg 3개",
+              "maxKg": 32,
+              "maxPieces": 3,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "First/Prestige: two carry-on bags, total 18 kg.",
+          "notesKo": "일등석/프레스티지: 기내 가방 2개, 합산 18 kg."
+        },
+        {
+          "id": "saver-americas",
+          "label": "Economy Saver (to/from Americas)",
+          "labelKo": "일반석 세이버 (미주 출도착)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead bin)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "dimsIncludeWheels": true
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                15
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Economy Saver to/from Americas: 1 bag 23 kg",
+              "labelKo": "일반석 세이버 미주 출도착: 23 kg 1개",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Economy (excluding Saver) to/from the Americas: 2 bags of 23 kg each.",
+              "noteKo": "미주 출도착 일반석(세이버 제외)은 23 kg 2개."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Checked size: total linear dimensions (H+W+L) max 158 cm including handles and wheels. Domestic Korea: Economy 20 kg, Prestige 30 kg.",
+      "globalNotesKo": "위탁 크기는 손잡이·바퀴 포함 3변 합 158 cm 이내. 국내선은 일반석 20 kg, 프레스티지 30 kg."
+    },
+    {
+      "id": "jejuair",
+      "name": "Jeju Air",
+      "nameKo": "제주항공",
+      "iata": "7C",
+      "type": "lcc",
+      "regions": [
+        "asia"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Jeju Air — Cabin baggage guide (기내 수하물 안내)",
+          "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on 55×40×20 cm + personal 40×30×15 cm, combined 10 kg",
+        "freeKo": "기내 가방 55×40×20 cm + 개인 소지품 40×30×15 cm, 합산 10 kg"
+      },
+      "tiers": [
+        {
+          "id": "basic",
+          "label": "Basic fare",
+          "labelKo": "베이직 운임",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on suitcase (overhead bin)",
+              "labelKo": "기내 캐리어 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "note": "3 sides within 115 cm and no side over 55 cm; 21 in or smaller.",
+              "noteKo": "3변 합 115 cm 이내, 한 변 55 cm 이하, 21인치 이하."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 소지품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                15
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Laptop, handbag, small duty-free bag.",
+              "noteKo": "노트북·핸드백·소량 면세품 등."
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "No free checked bag (Basic)",
+              "labelKo": "무료 위탁 수하물 없음 (베이직)",
+              "maxKg": 0,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "Checked allowance must be purchased; max 32 kg per bag, 158 cm.",
+              "noteKo": "위탁 수하물 별도 구매, 가방당 최대 32 kg, 158 cm."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "standard",
+          "label": "Standard fare",
+          "labelKo": "스탠다드 운임",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on suitcase (overhead bin)",
+              "labelKo": "기내 캐리어 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 소지품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                15
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Standard: 15 kg checked (1 piece)",
+              "labelKo": "스탠다드: 위탁 15 kg (1개)",
+              "maxKg": 15,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Guam/Saipan: 1 × 23 kg instead. International to/from Americas: 1 × 23 kg.",
+              "noteKo": "괌/사이판: 1×23 kg. 미주 노선: 1×23 kg."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "bizlite",
+          "label": "Biz Lite fare",
+          "labelKo": "비즈 라이트 운임",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on suitcase (overhead bin)",
+              "labelKo": "기내 캐리어 (선반)",
+              "maxCm": [
+                55,
+                40,
+                20
+              ],
+              "maxKg": 10,
+              "underSeat": false
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 소지품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                15
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Biz Lite: 30 kg checked (1 piece)",
+              "labelKo": "비즈 라이트: 위탁 30 kg (1개)",
+              "maxKg": 30,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Guam/Saipan: 2 × 23 kg. Americas: 2 × 23 kg.",
+              "noteKo": "괌/사이판: 2×23 kg. 미주: 2×23 kg."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Carry-on + personal item combined must weigh 10 kg or less; each item must separately meet its size limit. Checked: 158 cm, max 32 kg per bag.",
+      "globalNotesKo": "기내 휴대 수하물과 개인 소지품은 합산 10 kg 이하여야 하며 각각의 크기 규정을 충족해야 합니다. 위탁: 158 cm, 가방당 최대 32 kg."
+    },
+    {
+      "id": "ana",
+      "name": "ANA",
+      "nameKo": "ANA (전일본공수)",
+      "iata": "NH",
+      "type": "fsc",
+      "regions": [
+        "asia",
+        "north-america",
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "ANA — Carry-on Baggage Size and Rules (International)",
+          "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/international/carry-rule/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "ANA — Personal item size update from 1 July 2026",
+          "url": "https://www.ana.co.jp/en/it/special-notice/001424.html",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "ANA — Checked Baggage",
+          "url": "https://www.ana.co.jp/en/at/travel-information/baggage-information/checked-baggage/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on 55×40×25 cm + personal 40×30×20 cm, total 10 kg",
+        "freeKo": "기내 가방 55×40×25 cm + 개인 물품 40×30×20 cm, 합산 10 kg"
+      },
+      "tiers": [
+        {
+          "id": "economy",
+          "label": "Economy / Premium Economy",
+          "labelKo": "일반석 / 프리미엄 이코노미",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead compartment)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                25
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "dimsIncludeWheels": true,
+              "note": "Sum of 3 sides within 115 cm; wheels and handles included.",
+              "noteKo": "3변 합 115 cm 이내, 바퀴·손잡이 포함."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Size limit updated on 1 July 2026 (was smaller before).",
+              "noteKo": "2026-07-01부터 40×30×20 cm로 변경."
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Economy: 23 kg per piece (0–2 pieces by fare)",
+              "labelKo": "일반석: 1개 23 kg (운임별 0–2개)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "158 cm incl. wheels and handle; number of free pieces depends on fare rules.",
+              "noteKo": "바퀴·손잡이 포함 158 cm, 무료 개수는 운임에 따라 다름."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "business",
+          "label": "Business / First Class",
+          "labelKo": "비즈니스 / 퍼스트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead compartment)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                25
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "dimsIncludeWheels": true
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Business: up to 1–2 pieces × 32 kg",
+              "labelKo": "비즈니스: 1–2개 × 32 kg",
+              "maxKg": 32,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            },
+            {
+              "label": "First: 3 pieces × 32 kg",
+              "labelKo": "퍼스트: 3개 × 32 kg",
+              "maxKg": 32,
+              "maxPieces": 3,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "On aircraft with fewer than 100 seats the carry-on limit is 100 cm total (within 45×35×20 cm). Codeshare flights follow the operating airline.",
+      "globalNotesKo": "좌석 100석 미만 기종은 3변 합 100 cm(45×35×20 cm) 이내입니다. 공동운항편은 운항 항공사 규정이 적용됩니다."
+    },
+    {
+      "id": "jal",
+      "name": "JAL",
+      "nameKo": "JAL (일본항공)",
+      "iata": "JL",
+      "type": "fsc",
+      "regions": [
+        "asia",
+        "north-america",
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "JAL — Carry-on baggage",
+          "url": "https://www.jal.co.jp/en/inter/baggage/inflight/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "JAL — International Flights Checked baggage",
+          "url": "https://www.jal.co.jp/en/inter/baggage/checked/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on 55×40×25 cm + 1 personal item, total 10 kg",
+        "freeKo": "기내 가방 55×40×25 cm + 개인 물품 1개, 합산 10 kg"
+      },
+      "tiers": [
+        {
+          "id": "economy",
+          "label": "Economy / Premium Economy",
+          "labelKo": "일반석 / 프리미엄 이코노미",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead compartment)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                25
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "dimsIncludeWheels": true,
+              "note": "3-side total within 115 cm; handles, casters and wheels included.",
+              "noteKo": "3변 합 115 cm 이내, 손잡이·바퀴 포함."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal belonging (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Handbag, shopping bag etc.; must fit under the seat.",
+              "noteKo": "핸드백·쇼핑백 등, 좌석 아래에 들어가야 함."
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Economy: 2 pieces × 23 kg",
+              "labelKo": "일반석: 2개 × 23 kg",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 203,
+              "included": true,
+              "note": "Total outside dimensions (L+W+H) ≤ 203 cm incl. wheels and handles.",
+              "noteKo": "바퀴·손잡이 포함 3변 합 203 cm 이내."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "business",
+          "label": "Business / First Class",
+          "labelKo": "비즈니스 / 퍼스트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead compartment)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                55,
+                40,
+                25
+              ],
+              "maxKg": 10,
+              "underSeat": false,
+              "dimsIncludeWheels": true
+            },
+            {
+              "slot": "personal",
+              "label": "Personal belonging (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                20
+              ],
+              "maxKg": null,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 10,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Business/First: 3 pieces × 32 kg",
+              "labelKo": "비즈니스/퍼스트: 3개 × 32 kg",
+              "maxKg": 32,
+              "maxPieces": 3,
+              "maxSumCm": 203,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Total weight of both cabin items must not exceed 10 kg. Checked bag size differs from most airlines: 203 cm total.",
+      "globalNotesKo": "기내 두 개 아이템의 합산 무게는 10 kg 이하여야 합니다. 위탁 수하물 크기는 타사와 달리 3변 합 203 cm 기준입니다."
+    },
+    {
+      "id": "airasia",
+      "name": "AirAsia",
+      "nameKo": "에어아시아",
+      "iata": "AK",
+      "type": "lcc",
+      "regions": [
+        "asia"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "AirAsia Newsroom — Cabin baggage guidelines (2024-08-08)",
+          "url": "https://newsroom.airasia.com/news/travel-advisory-airasia-cabin-baggage-guidelines",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "AirAsia Newsroom — Checked baggage 20–60 kg, 32 kg/bag (2026-07-21)",
+          "url": "https://newsroom.airasia.com/news/2026/7/21/what-if-you-bring-more-airasia-philippines-lets-you-check-in-as-many-bags-as-you-need",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Cabin bag 56×36×23 cm + personal 40×30×10 cm, combined 7 kg",
+        "freeKo": "기내 가방 56×36×23 cm + 개인 소지품 40×30×10 cm, 합산 7 kg"
+      },
+      "tiers": [
+        {
+          "id": "economy",
+          "label": "All fares (economy cabin)",
+          "labelKo": "전 운임 (일반석)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Cabin bag (overhead storage)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 7,
+              "underSeat": false,
+              "note": "Combined 7 kg with the personal item.",
+              "noteKo": "개인 소지품과 합산 7 kg."
+            },
+            {
+              "slot": "personal",
+              "label": "Small personal item (under seat)",
+              "labelKo": "소형 개인 소지품 (좌석 아래)",
+              "maxCm": [
+                40,
+                30,
+                10
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Handbag, laptop bag or diaper bag.",
+              "noteKo": "핸드백·노트북 가방·기저귀 가방."
+            }
+          ],
+          "combinedMaxKg": 7,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Prepaid checked baggage 20–60 kg (max 32 kg per bag)",
+              "labelKo": "사전 구매 위탁 수하물 20–60 kg (가방당 최대 32 kg)",
+              "maxKg": 32,
+              "maxPieces": 1,
+              "maxSumCm": null,
+              "included": false,
+              "note": "Checked dimension limits not verified — confirm with AirAsia. Multiple bags allowed within purchased total weight.",
+              "noteKo": "위탁 수하물 크기 제한은 확인하지 못함 — 에어아시아에 확인 필요. 구매한 총 무게 안에서 여러 개 가능."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Excess cabin baggage must be checked at the counter; gate checking incurs a fee. Infants have no cabin allowance.",
+      "globalNotesKo": "기내 허용량 초과 가방은 카운터에서 부탁해야 하며 게이트 위탁은 수수료가 있습니다. 유아는 기내 허용량이 없습니다."
+    },
+    {
+      "id": "delta",
+      "name": "Delta Air Lines",
+      "nameKo": "델타항공",
+      "iata": "DL",
+      "type": "fsc",
+      "regions": [
+        "north-america"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Delta — Carry-On Baggage",
+          "url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Delta — Baggage Policy and Fees",
+          "url": "https://www.delta.com/us/en/baggage/overview",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on 56×35×23 cm + 1 personal item (no cabin weight limit published)",
+        "freeKo": "기내 가방 56×35×23 cm + 개인 물품 1개 (기내 무게 제한 미공시)"
+      },
+      "tiers": [
+        {
+          "id": "main",
+          "label": "Main / Comfort (includes carry-on)",
+          "labelKo": "메인/컴포트 (기내 가방 포함)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead bin)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                56,
+                35,
+                23
+              ],
+              "maxKg": null,
+              "underSeat": false,
+              "note": "22×14×9 in, max 45 linear in (114 cm); includes handles and wheels. No cabin weight limit is published.",
+              "noteKo": "22×14×9 in, 3변 합 114 cm, 손잡이·바퀴 포함. 기내 무게 제한은 안내되지 않음."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                43,
+                25,
+                22
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Approx. 17×10×9 in (purse, laptop bag).",
+              "noteKo": "약 17×10×9 in(핸드백·노트북 가방)."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "1st checked bag 23 kg (US domestic $45)",
+              "labelKo": "위탁 1번째 23 kg (미국 국내 $45)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 157,
+              "included": false,
+              "note": "2nd bag $55. 62 in / 157 cm total. Delta One / First: 32 kg.",
+              "noteKo": "2번째 $55. 3변 합 157 cm. Delta One/First는 32 kg."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "basic",
+          "label": "Basic Economy",
+          "labelKo": "베이직 이코노미",
+          "items": [
+            {
+              "slot": "personal",
+              "label": "Personal item only (under seat)",
+              "labelKo": "개인 물품만 (좌석 아래)",
+              "maxCm": [
+                43,
+                25,
+                22
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "Basic Economy does not include a carry-on bag.",
+              "noteKo": "베이직 이코노미에는 기내 가방이 포함되지 않습니다."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "1st checked bag 23 kg (US domestic $45)",
+              "labelKo": "위탁 1번째 23 kg (미국 국내 $45)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 157,
+              "included": false,
+              "note": "Basic Economy bags must be checked.",
+              "noteKo": "베이직 이코노미 가방은 위탁해야 합니다."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Carry-on weight limit: not published (미공시). Individual dimensions 22×14×9 in incl. handles and wheels, total 45 linear in (114 cm).",
+      "globalNotesKo": "기내 무게 제한은 미공시입니다. 개별 치수 22×14×9 in(손잡이·바퀴 포함), 합계 114 cm."
+    },
+    {
+      "id": "united",
+      "name": "United Airlines",
+      "nameKo": "유나이티드항공",
+      "iata": "UA",
+      "type": "fsc",
+      "regions": [
+        "north-america"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "United — Carry-on bags",
+          "url": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Carry-on 56×35×23 cm + personal 43×25×22 cm",
+        "freeKo": "기내 가방 56×35×23 cm + 개인 물품 43×25×22 cm"
+      },
+      "tiers": [
+        {
+          "id": "standard",
+          "label": "Main cabin / First (not Basic Economy)",
+          "labelKo": "일반석/퍼스트 (베이직 이코노미 제외)",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag (overhead bin)",
+              "labelKo": "기내 가방 (선반)",
+              "maxCm": [
+                56,
+                35,
+                23
+              ],
+              "maxKg": null,
+              "underSeat": false,
+              "dimsIncludeWheels": true,
+              "note": "9×14×22 in; include handle and wheels. No cabin weight limit published.",
+              "noteKo": "9×14×22 in, 손잡이·바퀴 포함. 기내 무게 제한 미공시."
+            },
+            {
+              "slot": "personal",
+              "label": "Personal item (under seat)",
+              "labelKo": "개인 물품 (좌석 아래)",
+              "maxCm": [
+                43,
+                25,
+                22
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "9×10×17 in (purse, backpack, laptop bag).",
+              "noteKo": "9×10×17 in (핸드백·백팩·노트북 가방)."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Checked bag: 23 kg / 158 cm",
+              "labelKo": "위탁 수하물: 23 kg / 158 cm",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "Fees and free allowance were not re-verified on this run — check United's baggage calculator.",
+              "noteKo": "요금·무료 허용량은 이번 확인에서 재검증하지 못함 — 유나이티드 수하물 계산기 확인."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "basic",
+          "label": "Basic Economy",
+          "labelKo": "베이직 이코노미",
+          "items": [
+            {
+              "slot": "personal",
+              "label": "Personal item only (under seat)",
+              "labelKo": "개인 물품만 (좌석 아래)",
+              "maxCm": [
+                43,
+                25,
+                22
+              ],
+              "maxKg": null,
+              "underSeat": true,
+              "note": "No carry-on bag unless flying to South America, across the Atlantic or across the Pacific.",
+              "noteKo": "남미·대서양·태평양 횡단이 아니면 기내 가방 불가."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [
+            {
+              "id": "basic-carryon",
+              "label": "Basic Economy carry-on only on South America / Atlantic / Pacific routes",
+              "labelKo": "베이직 이코노미 기내 가방: 남미·대서양·태평양 노선만 가능",
+              "maxCm": [
+                56,
+                35,
+                23
+              ],
+              "maxKg": null,
+              "note": "On other Basic Economy trips all other bags must be checked.",
+              "noteKo": "그 외 베이직 이코노미는 모든 추가 가방을 위탁해야 합니다."
+            }
+          ],
+          "checkedBags": [
+            {
+              "label": "Checked bag: 23 kg / 158 cm (fee applies)",
+              "labelKo": "위탁 수하물: 23 kg / 158 cm (유료)",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": false,
+              "note": "See United's checked bag fee calculator.",
+              "noteKo": "유나이티드 위탁 수하물 요금 계산기 참고."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Carry-on weight limit: not published (미공시). Measurements include handle and wheels.",
+      "globalNotesKo": "기내 무게 제한은 미공시입니다. 치수는 손잡이·바퀴 포함입니다."
+    },
+    {
+      "id": "emirates",
+      "name": "Emirates",
+      "nameKo": "에미레이트항공",
+      "iata": "EK",
+      "type": "fsc",
+      "regions": [
+        "middle-east",
+        "europe",
+        "asia",
+        "north-america"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Emirates — Cabin Baggage Rules",
+          "url": "https://www.emirates.com/english/before-you-fly/baggage/cabin-baggage-rules/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Emirates — Checked baggage rules",
+          "url": "https://www.emirates.com/english/before-you-fly/baggage/checked-baggage/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Economy 1 bag 7 kg, 55×38×22 cm",
+        "freeKo": "일반석 7 kg 1개, 55×38×22 cm"
+      },
+      "tiers": [
+        {
+          "id": "economy",
+          "label": "Economy Class",
+          "labelKo": "일반석",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag",
+              "labelKo": "기내 가방",
+              "maxCm": [
+                55,
+                38,
+                22
+              ],
+              "maxKg": 7,
+              "underSeat": false,
+              "note": "For flights from Brazil the cabin limit is 10 kg.",
+              "noteKo": "브라질 출발편은 기내 10 kg까지."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Checked baggage: route & class dependent",
+              "labelKo": "위탁 수하물: 노선·클래스에 따라 다름",
+              "maxKg": 0,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Emirates uses a weight concept per route — check the Emirates baggage calculator for your route.",
+              "noteKo": "에미레이트는 노선별 무게 기준 — 노선별 수하물 계산기 확인."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "premium",
+          "label": "Premium Economy",
+          "labelKo": "프리미엄 이코노미",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag",
+              "labelKo": "기내 가방",
+              "maxCm": [
+                55,
+                38,
+                22
+              ],
+              "maxKg": 10,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Checked baggage: route & class dependent",
+              "labelKo": "위탁 수하물: 노선·클래스에 따라 다름",
+              "maxKg": 0,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "See Emirates baggage allowance by route.",
+              "noteKo": "노선별 수하물 허용량 참고."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "business",
+          "label": "Business & First Class",
+          "labelKo": "비즈니스 / 퍼스트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on bag",
+              "labelKo": "기내 가방",
+              "maxCm": [
+                55,
+                38,
+                22
+              ],
+              "maxKg": 7,
+              "underSeat": false,
+              "note": "Plus one briefcase or garment bag (7 kg) — briefcase max 45×35×20 cm.",
+              "noteKo": "서류가방 또는 가먼트백 7 kg 추가(서류가방 최대 45×35×20 cm)."
+            },
+            {
+              "slot": "personal",
+              "label": "Briefcase or garment bag",
+              "labelKo": "서류가방 또는 가먼트백",
+              "maxCm": [
+                45,
+                35,
+                20
+              ],
+              "maxKg": 7,
+              "underSeat": true
+            }
+          ],
+          "combinedMaxKg": 14,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Checked baggage: route & class dependent",
+              "labelKo": "위탁 수하물: 노선·클래스에 따라 다름",
+              "maxKg": 0,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "See Emirates baggage allowance by route.",
+              "noteKo": "노선별 수하물 허용량 참고."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Boarding from India: one cabin bag only, max 115 cm total. Flights from Brazil: 10 kg cabin allowance. Powders ≥350 ml restricted to/from the US, Australia and New Zealand.",
+      "globalNotesKo": "인도 탑승: 기내 가방 1개만, 3변 합 115 cm. 브라질 출발: 기내 10 kg. 미국·호주·뉴질랜드 출도착은 350 ml 이상 분말 반입 제한."
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar Airways",
+      "nameKo": "카타르항공",
+      "iata": "QR",
+      "type": "fsc",
+      "regions": [
+        "middle-east",
+        "europe",
+        "asia",
+        "north-america"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Qatar Airways — Checked and carry-on baggage allowance",
+          "url": "https://www.qatarairways.com/en-us/baggage/allowance.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Economy 1 piece 7 kg, 50×37×25 cm",
+        "freeKo": "일반석 1개 7 kg, 50×37×25 cm"
+      },
+      "tiers": [
+        {
+          "id": "lite",
+          "label": "Economy Lite",
+          "labelKo": "이코노미 라이트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                50,
+                37,
+                25
+              ],
+              "maxKg": 7,
+              "underSeat": false,
+              "note": "Flights to/from Brazil: 10 kg. Laptop bags count as carry-on if carried separately.",
+              "noteKo": "브라질 출도착 10 kg. 노트북 가방을 따로 들면 기내 수하물로 계산."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Africa/Americas: 1 piece 23 kg · Other: 20 kg",
+              "labelKo": "아프리카·미주: 23 kg 1개 · 그 외: 20 kg",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "Economy Lite to/from Africa or the Americas: 1 piece up to 23 kg; all other destinations: 20 kg.",
+              "noteKo": "아프리카·미주 노선 라이트: 23 kg 1개; 그 외 노선: 20 kg."
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "classic",
+          "label": "Economy Classic",
+          "labelKo": "이코노미 클래식",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                50,
+                37,
+                25
+              ],
+              "maxKg": 7,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Africa/Americas: 2 pieces 23 kg · Other: 25 kg",
+              "labelKo": "아프리카·미주: 23 kg 2개 · 그 외: 25 kg",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "convenience",
+          "label": "Economy Convenience",
+          "labelKo": "이코노미 컨비니언스",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                50,
+                37,
+                25
+              ],
+              "maxKg": 7,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Africa/Americas: 2 pieces 23 kg · Other: 30 kg",
+              "labelKo": "아프리카·미주: 23 kg 2개 · 그 외: 30 kg",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "comfort",
+          "label": "Economy Comfort",
+          "labelKo": "이코노미 컴포트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                50,
+                37,
+                25
+              ],
+              "maxKg": 7,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Africa/Americas: 2 pieces 23 kg · Other: 35 kg",
+              "labelKo": "아프리카·미주: 23 kg 2개 · 그 외: 35 kg",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "business",
+          "label": "Business / First Class",
+          "labelKo": "비즈니스 / 퍼스트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage ×2",
+              "labelKo": "기내 수하물 2개",
+              "maxCm": [
+                50,
+                37,
+                25
+              ],
+              "maxKg": 15,
+              "underSeat": false,
+              "note": "Two pieces, total 15 kg.",
+              "noteKo": "2개 합산 15 kg."
+            }
+          ],
+          "combinedMaxKg": 15,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Business: 40 kg total",
+              "labelKo": "비즈니스: 합산 40 kg",
+              "maxKg": 32,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Carry-on max size 50×37×25 cm; one small purse/briefcase, coat, umbrella and walking stick may be carried in addition.",
+      "globalNotesKo": "기내 최대 크기 50×37×25 cm. 작은 핸드백·서류가방, 외투, 우산, 지팡이는 추가 가능."
+    },
+    {
+      "id": "cathay",
+      "name": "Cathay Pacific",
+      "nameKo": "캐세이퍼시픽",
+      "iata": "CX",
+      "type": "fsc",
+      "regions": [
+        "asia",
+        "north-america",
+        "europe"
+      ],
+      "checked": "2026-12-22",
+      "reviewDue": "2027-04-21",
+      "confidence": "official",
+      "sources": [
+        {
+          "label": "Cathay Pacific — Fare classes (cabin & checked baggage)",
+          "url": "https://flights.cathaypacific.com/en_GB/fare-classes.html",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Cathay Pacific — What is my carry-on baggage allowance?",
+          "url": "https://www.cathaypacific.com/cx/en_GB/faqs/baggage/cabin-baggage-allowance/what-is-my-carry-on-baggage-allowance.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "summary": {
+        "free": "Economy: 1 bag 7 kg, 56×36×23 cm + small personal item",
+        "freeKo": "일반석: 7 kg 1개, 56×36×23 cm + 소형 개인 물품"
+      },
+      "tiers": [
+        {
+          "id": "light",
+          "label": "Economy Light",
+          "labelKo": "이코노미 라이트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 7,
+              "underSeat": false,
+              "note": "Plus one small personal item (handbag, laptop bag) under the seat.",
+              "noteKo": "좌석 아래 들어가는 소형 개인 물품 1개 추가."
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Economy Light: 1 piece 23 kg",
+              "labelKo": "이코노미 라이트: 23 kg 1개",
+              "maxKg": 23,
+              "maxPieces": 1,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "essential",
+          "label": "Economy Essential / Flex",
+          "labelKo": "이코노미 에센셜 / 플렉스",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 7,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Essential/Flex: 2 pieces × 23 kg",
+              "labelKo": "에센셜/플렉스: 23 kg 2개",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "premium",
+          "label": "Premium Economy",
+          "labelKo": "프리미엄 이코노미",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 7,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Premium Economy: 2 pieces × 23 kg",
+              "labelKo": "프리미엄 이코노미: 23 kg 2개",
+              "maxKg": 23,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "business",
+          "label": "Business Class",
+          "labelKo": "비즈니스",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 10,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "Business: 2 pieces × 32 kg",
+              "labelKo": "비즈니스: 32 kg 2개",
+              "maxKg": 32,
+              "maxPieces": 2,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        },
+        {
+          "id": "first",
+          "label": "First Class",
+          "labelKo": "퍼스트",
+          "items": [
+            {
+              "slot": "cabin",
+              "label": "Carry-on baggage",
+              "labelKo": "기내 수하물",
+              "maxCm": [
+                56,
+                36,
+                23
+              ],
+              "maxKg": 15,
+              "underSeat": false
+            }
+          ],
+          "combinedMaxKg": null,
+          "addOns": [],
+          "checkedBags": [
+            {
+              "label": "First: 3 pieces × 32 kg",
+              "labelKo": "퍼스트: 32 kg 3개",
+              "maxKg": 32,
+              "maxPieces": 3,
+              "maxSumCm": 158,
+              "included": true,
+              "note": "",
+              "noteKo": ""
+            }
+          ],
+          "notes": "",
+          "notesKo": ""
+        }
+      ],
+      "globalNotes": "Cabin baggage size 56×36×23 cm applies in all classes; weight 7 kg Economy/Premium Economy, 10 kg Business, 15 kg First. Allowance varies with member status and partner flights.",
+      "globalNotesKo": "기내 가방 크기는 전 클래스 56×36×23 cm, 무게는 일반석 7 kg·비즈니스 10 kg·퍼스트 15 kg. 회원 등급·파트너 항공편에 따라 달라질 수 있습니다."
+    }
+  ]
+}

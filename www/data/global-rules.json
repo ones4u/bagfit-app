@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewDue": "2027-04-21",
+  "rules": [
+    {
+      "id": "powerBanks",
+      "icon": "🔋",
+      "title": "Power banks & spare batteries",
+      "titleKo": "보조배터리·여분 배터리",
+      "effective": "2026-03-27",
+      "summary": "Max 2 power banks per person · carry-on only · do not recharge on board · individually protected · ≤100 Wh no approval · >100–160 Wh needs airline approval · >160 Wh forbidden.",
+      "summaryKo": "1인 최대 2개 · 기내 반입만 · 기내 충전 금지 · 개별 단락 방지 · 100 Wh 이하 무승인 · 100~160 Wh 항공사 승인 · 160 Wh 초과 반입 불가.",
+      "points": [
+        {
+          "en": "Each power bank is a spare battery: checked baggage is prohibited.",
+          "ko": "보조배터리는 여분 배터리로 위탁 수하물 반입 금지."
+        },
+        {
+          "en": "The limit of 2 power banks per person is absolute, regardless of other spare batteries carried.",
+          "ko": "다른 여분 배터리 수와 관계없이 1인 2개 제한은 절대적입니다."
+        },
+        {
+          "en": "Insulate terminals (original packaging, tape, separate pouch) and avoid using a power bank to charge devices in flight.",
+          "ko": "단자를 테이프·파우치·원래 포장으로 절연하고, 기내에서 휴대폰 충전용으로 사용하는 것은 권장되지 않습니다."
+        },
+        {
+          "en": "Laptops and other devices containing batteries up to 100 Wh may be checked if switched off completely; devices with batteries >2.7 Wh should stay in carry-on.",
+          "ko": "100 Wh 이하 배터리가 내장된 기기는 완전히 끄면 위탁 가능하지만, 2.7 Wh 초과 기기는 기내 반입을 권장합니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICAO — Addendum No. 1 to the 2025–2026 Technical Instructions (Doc 9284)",
+          "url": "https://www.icao.int/filebrowser/download/92841?fid=92841",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "ICAO — New power bank restrictions will safeguard international aviation (27 Mar 2026)",
+          "url": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "UK CAA — Changes to rules on the carriage of lithium cells/batteries and power banks",
+          "url": "https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "liquids",
+      "icon": "🧴",
+      "title": "Liquids, gels & aerosols (carry-on)",
+      "titleKo": "액체·젤·에어로졸 (기내)",
+      "summary": "The rule depends on the departure airport. EU/EEA: containers max 100 mL in a 1 L clear bag. UK: some airports now allow containers up to 2 L, others still 100 mL.",
+      "summaryKo": "출발 공항 기준입니다. EU/EEA는 용기당 100 mL·1 L 투명 비닐봉투, 영국은 2 L 허용 공항과 100 mL 공항이 나뉩니다.",
+      "points": [
+        {
+          "en": "The limit is the container capacity, not the amount inside: a half-empty 200 mL bottle is not allowed where 100 mL applies.",
+          "ko": "제한은 용기 용량 기준입니다. 100 mL 적용 공항에서는 200 mL 병에 절반만 들어 있어도 불가."
+        },
+        {
+          "en": "UK airports allowing up to 2 L: Heathrow, Gatwick, Edinburgh, Birmingham, Bristol, Belfast City (and several others).",
+          "ko": "영국 2 L 허용 공항: 히스로·개트윅·에든버러·버밍엄·브리스톨·벨파스트시티 등."
+        },
+        {
+          "en": "UK airports still at 100 mL: Manchester, Stansted, Luton, Glasgow, Newcastle, East Midlands, Leeds Bradford, Aberdeen, Southampton (check your airport's page).",
+          "ko": "영국 100 mL 유지 공항: 맨체스터·스탠스테드·루턴·글래스고·뉴캐슬·이스트미들랜즈·리즈브래드퍼드·애버딘·사우샘프턴 등(공항 페이지 확인)."
+        },
+        {
+          "en": "Medicines, baby food and special diets may exceed the limit (up to 2 L at UK airports). Duty-free in a sealed STEB bag with receipt is exempt.",
+          "ko": "의약품·유아식·특수식은 예외(영국 공항 2 L까지). 밀봉 STEB 면세품(영수증 포함)은 예외."
+        }
+      ],
+      "airports": [
+        {
+          "code": "LHR",
+          "name": "Heathrow",
+          "limitMl": 2000,
+          "note": "Terminals 2–5; leave liquids & laptops in bag",
+          "noteKo": "2–5터미널, 액체·노트북 꺼내지 않음"
+        },
+        {
+          "code": "LGW",
+          "name": "Gatwick",
+          "limitMl": 2000,
+          "note": "Not in metal or double-walled containers",
+          "noteKo": "금속·이중 용기는 비워서"
+        },
+        {
+          "code": "EDI",
+          "name": "Edinburgh",
+          "limitMl": 2000,
+          "note": "Liquids stay in bag",
+          "noteKo": "가방에 그대로"
+        },
+        {
+          "code": "BHX",
+          "name": "Birmingham",
+          "limitMl": 2000,
+          "note": "No clear bag needed",
+          "noteKo": "투명봉투 불필요"
+        },
+        {
+          "code": "BRS",
+          "name": "Bristol",
+          "limitMl": 2000,
+          "note": "Keep in bag, no plastic bag",
+          "noteKo": "가방에 그대로, 비닐봉투 불필요"
+        },
+        {
+          "code": "BFS",
+          "name": "Belfast City",
+          "limitMl": 2000,
+          "note": "",
+          "noteKo": ""
+        },
+        {
+          "code": "MAN",
+          "name": "Manchester",
+          "limitMl": 100,
+          "note": "No plastic bag needed",
+          "noteKo": "비닐봉투 불필요"
+        },
+        {
+          "code": "STN",
+          "name": "Stansted",
+          "limitMl": 100,
+          "note": "Leave in hand luggage",
+          "noteKo": "기내짐에 그대로"
+        },
+        {
+          "code": "LTN",
+          "name": "London Luton",
+          "limitMl": 100,
+          "note": "Keep in bag",
+          "noteKo": "가방에 그대로"
+        },
+        {
+          "code": "GLA",
+          "name": "Glasgow",
+          "limitMl": 100,
+          "note": "No liquid bag needed",
+          "noteKo": "비닐봉투 불필요"
+        },
+        {
+          "code": "NCL",
+          "name": "Newcastle",
+          "limitMl": 100,
+          "note": "Leave in hand luggage",
+          "noteKo": "기내짐에 그대로"
+        },
+        {
+          "code": "EMA",
+          "name": "East Midlands",
+          "limitMl": 100,
+          "note": "No plastic bag needed",
+          "noteKo": "비닐봉투 불필요"
+        },
+        {
+          "code": "LBA",
+          "name": "Leeds Bradford",
+          "limitMl": 100,
+          "note": "",
+          "noteKo": ""
+        }
+      ],
+      "euNote": "EU/EEA default: containers max 100 mL, packed in one transparent resealable bag of max 1 L (approx. 20×20 cm), one bag per passenger.",
+      "euNoteKo": "EU/EEA 기본: 용기당 100 mL, 최대 1 L(약 20×20 cm) 투명 지퍼백 1개, 1인 1봉투.",
+      "sources": [
+        {
+          "label": "Heathrow — Hand baggage and liquids",
+          "url": "https://www.heathrow.com/at-the-airport/security-and-baggage/hand-baggage-and-liquids",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "GOV.UK — Hand luggage restrictions at UK airports: Liquids",
+          "url": "https://www.gov.uk/hand-luggage-restrictions/liquids",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "flyteller — UK airport liquids rules (airport pages checked 18 Nov 2026)",
+          "url": "https://flyteller.com/rules/liquids",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "vapes",
+      "icon": "🚭",
+      "title": "E-cigarettes, vapes & lighters",
+      "titleKo": "전자담배·베이프·라이터",
+      "summary": "Carry-on only (checked baggage prohibited). One lighter per person; e-cigarettes must have batteries ≤100 Wh and must not be used or charged in flight.",
+      "summaryKo": "기내 반입만 가능(위탁 금지). 라이터는 1인 1개, 전자담배는 배터리 100 Wh 이하이며 기내 사용·충전 금지.",
+      "points": [
+        {
+          "en": "Lighters: one per person, on your person or in carry-on.",
+          "ko": "라이터: 1인 1개, 몸에 소지하거나 기내 가방에."
+        },
+        {
+          "en": "E-cigarettes and vapes: carry-on only, not recharged or used on board.",
+          "ko": "전자담배: 기내 반입만, 기내 충전·사용 금지."
+        },
+        {
+          "en": "Spare lithium batteries for vapes follow the same 100 Wh rule as power banks.",
+          "ko": "전자담배용 여분 리튬 배터리도 보조배터리와 같은 100 Wh 기준."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Korean Air — Transport restrictions (lighters, e-cigarettes, power banks)",
+          "url": "https://news.koreanair.com/%ed%8e%b8%ec%95%88%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%9c-%ed%95%ad%ea%b3%b5%ec%97%ac%ed%96%89-%ec%9c%84%ed%95%b4-%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5%ec%9d%b4-%ea%bc%ad-%ed%95%84/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "UK CAA — Dangerous goods (passenger guidance)",
+          "url": "https://www.caa.co.uk/passengers/before-you-fly/baggage/dangerous-goods/",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "checkedProhibited",
+      "icon": "🚫",
+      "title": "Never in checked baggage",
+      "titleKo": "위탁 수하물 금지 물품",
+      "summary": "Spare lithium batteries, power banks, e-cigarettes, lighters and smart-bag batteries must travel in the cabin. Valuables, documents and medicines should stay with you.",
+      "summaryKo": "여분 리튬 배터리·보조배터리·전자담배·라이터·스마트백 배터리는 기내로. 귀중품·서류·약은 몸에 지참하세요.",
+      "points": [
+        {
+          "en": "Smart bags with a removable battery: remove the battery and carry it in the cabin before checking the bag.",
+          "ko": "배터리 분리형 스마트백: 위탁 전 배터리를 빼서 기내로 가져가세요."
+        },
+        {
+          "en": "Batteries installed in devices over 100 Wh need airline approval; over 160 Wh are forbidden.",
+          "ko": "100 Wh 초과 내장 배터리는 항공사 승인, 160 Wh 초과는 반입 불가."
+        },
+        {
+          "en": "Valuables, cash, jewellery, laptops, medication and travel documents should not be in checked bags.",
+          "ko": "귀중품·현금·보석·노트북·약·여행 서류는 위탁하지 마세요."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICAO — Technical Instructions Addendum No. 1 (27 Mar 2026)",
+          "url": "https://www.icao.int/filebrowser/download/92841?fid=92841",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "easyJet — Dangerous goods (T&Cs)",
+          "url": "https://www.easyjet.com/en/terms-and-conditions/dangerous-goods",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "airlineNotes",
+      "icon": "📌",
+      "title": "Airline-specific things people miss",
+      "titleKo": "항공사별 놓치기 쉬운 규정",
+      "summary": "Dims are compared after sorting the three sides. Some airlines include wheels/handles in the size; some count the personal item toward the weight limit.",
+      "summaryKo": "세 변을 정렬해 비교합니다. 일부 항공사는 크기에 바퀴·손잡이를 포함하고, 일부는 개인 소지품 무게를 합산합니다.",
+      "points": [
+        {
+          "en": "easyJet, Wizz Air, ANA, JAL, United, Delta: wheels/handles are included in the stated size.",
+          "ko": "easyJet·Wizz Air·ANA·JAL·United·Delta: 바퀴·손잡이 포함 치수."
+        },
+        {
+          "en": "Korean Air, Jeju Air, ANA, JAL, AirAsia: carry-on + personal item share one combined weight (10 kg, 10 kg, 10 kg, 10 kg, 7 kg).",
+          "ko": "대한항공·제주항공·ANA·JAL·에어아시아: 기내 가방+개인 물품 합산 무게(10·10·10·10·7 kg)."
+        },
+        {
+          "en": "Ryanair, Wizz Air and easyJet sell a large cabin bag add-on — a bag that fails the free size may pass with that option.",
+          "ko": "라이언에어·위즈에어·이지젯은 대형 기내 가방을 추가 구매할 수 있어, 무료 기준 초과 가방도 그 옵션으로 가능할 수 있습니다."
+        },
+        {
+          "en": "Delta and United do not publish a cabin weight limit (미공시).",
+          "ko": "델타·유나이티드는 기내 무게 제한을 공시하지 않습니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ryanair — Bag Policy",
+          "url": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Wizz Air — Baggage allowance",
+          "url": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "easyJet — Cabin bags",
+          "url": "https://www.easyjet.com/en/help/baggage/cabin-bags",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Korean Air — Carry-on baggage",
+          "url": "https://www.koreanair.com/contents/plan-your-travel/baggage/carry-on-baggage",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Jeju Air — Cabin baggage",
+          "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/cabinBaggage.do",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "ANA — Carry-on rules",
+          "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/international/carry-rule/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "JAL — Carry-on baggage",
+          "url": "https://www.jal.co.jp/en/inter/baggage/inflight/",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "AirAsia — Cabin baggage guidelines",
+          "url": "https://newsroom.airasia.com/news/travel-advisory-airasia-cabin-baggage-guidelines",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "Delta — Carry-On Baggage",
+          "url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+          "checked": "2026-12-22"
+        },
+        {
+          "label": "United — Carry-on bags",
+          "url": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

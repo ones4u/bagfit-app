@@ -86,3 +86,4 @@ GitHub Pages: `ones4u/bagfit-app` → branch `main`, folder `/docs`. `www/` 수�
 
 - Android Kotlin WebView 래퍼 + AdMob(배너 상시, 전면 every_n=3·180초 쿨다운, 규정 카드 전면 금지) + UMP, `app-ads.txt`, 스토어 자산.
 - 항공사 100곳+ 확장(지역 팩), 5곳 나란히 비교, 공항별 액체류 체커(Wave 2).
+

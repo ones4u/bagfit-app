@@ -82,7 +82,7 @@
   function sideLabel(side) { return ({ largest: L("largest side", "가장 긴 변"), middle: L("middle side", "중간 변"), smallest: L("smallest side", "가장 짧은 변") })[side] || side; }
 
   function svgBarsHtml(bagSorted, limitSorted) {
-    var labels = [L("Largest", "긴 변"), L("Middle", "중간"), L("Smallest", "짧은")];
+    var labels = [L("Smallest", "짧은 변"), L("Middle", "중간 변"), L("Largest", "긴 변")];
     var max = Math.max(bagSorted[2], limitSorted[2], 1) * 1.08;
     var rows = "";
     for (var i = 2; i >= 0; i--) {
@@ -120,7 +120,7 @@
     if (!t.checkedBags || !t.checkedBags.length) return "";
     var h = '<div class="table-wrap"><table><thead><tr><th>' + L("Checked baggage option", "위탁 수하물") + '</th><th>' + L("Max kg", "최대 무게") + "</th><th>" + L("Included", "포함") + "</th></tr></thead><tbody>";
     t.checkedBags.forEach(function (c) {
-      h += "<tr><td>" + esc(lb(c, "label")) + (c.maxPieces > 1 ? " ×" + c.maxPieces : "") + '</td><td class="num">' + (c.maxKg > 0 ? esc(fmtWt(c.maxKg)) : "–") + '</td><td>' + (c.included ? '<span class="badge ok">' + L("included", "포함") + "</span>" : '<span class="badge warn">' + L("paid", "유료") + "</span>") + "</td></tr>";
+      h += "<tr><td>" + esc(lb(c, "label")) + (c.maxPieces > 1 && lb(c, "label").indexOf("×") < 0 ? " ×" + c.maxPieces : "") + '</td><td class="num">' + (c.maxKg > 0 ? esc(fmtWt(c.maxKg)) : "–") + '</td><td>' + (c.included ? '<span class="badge ok">' + L("included", "포함") + "</span>" : '<span class="badge warn">' + L("paid", "유료") + "</span>") + "</td></tr>";
     });
     return h + "</tbody></table></div>";
   }
@@ -131,7 +131,7 @@
       lines.push('<b>' + esc(lb(v.addOn, "label")) + "</b> (" + esc(dimStr(v.addOn.maxCm)) + (v.addOn.maxKg != null ? " / " + esc(fmtWt(v.addOn.maxKg)) : "") + ") — " + esc(lb(v.addOn, "note")));
     }
     // another fare tier of the same airline that works without add-ons
-    if (v.status !== "ok") {
+    if (v.status === "fail") {
       for (var i = 0; i < a.tiers.length; i++) {
         var t2 = a.tiers[i];
         if (t2.id === v.tier.id) continue;
@@ -164,7 +164,7 @@
     // bars
     var cmp = v.status === "ok" ? v.check : (v.status === "conditional" ? v.addOnCheck : v.check);
     if (cmp && cmp.bagSorted && cmp.limitSorted) h += '<div class="card" style="margin-bottom:10px;padding:12px 14px"><div class="section-title" style="margin-top:0">' + L("Bag vs allowance", "가방 vs 허용 크기") + "</div>" + svgBarsHtml(cmp.bagSorted, cmp.limitSorted) + "</div>";
-    h += alternativesHtml(v, a, bag);
+    h += (v.status !== "ok" ? alternativesHtml(v, a, bag) : "");
     h += '<div class="section-title">' + L("Allowance", "허용 규격") + "</div>" + allowanceTable(a, t);
     if (t.combinedMaxKg != null) h += '<p class="note">' + L("Combined weight limit of ", "합산 무게 한도 ") + esc(fmtWt(t.combinedMaxKg)) + L(" applies to the carry-on bag and personal item together.", "이 기내 가방과 개인 소품을 합친 무게입니다.") + "</p>";
     h += '<p class="note">' + esc(lb(t, "notes")) + "</p>";

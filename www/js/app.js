@@ -97,8 +97,8 @@
   function reasonsHtml(v) {
     if (!v.reasons || !v.reasons.length) return "";
     return '<ul class="reason-list">' + v.reasons.map(function (r) {
-      if (r.type === "dim") return "<li><span>" + esc(sideLabel(r.side) + " " + fmtDim(r.bagCm) + " &gt; " + L("limit", "한도") + " " + fmtDim(r.limitCm)) + "</span><b>+" + esc(fmtDim(r.overCm)) + "</b></li>";
-      if (r.type === "weight") return "<li><span>" + esc(L("Weight", "무게") + " " + fmtWt(r.bagKg) + " &gt; " + L("limit", "한도") + " " + fmtWt(r.limitKg)) + "</span><b>+" + esc(fmtWt(r.overKg)) + "</b></li>";
+      if (r.type === "dim") return "<li><span>" + esc(sideLabel(r.side) + " " + fmtDim(r.bagCm) + " > " + L("limit", "한도") + " " + fmtDim(r.limitCm)) + "</span><b>+" + esc(fmtDim(r.overCm)) + "</b></li>";
+      if (r.type === "weight") return "<li><span>" + esc(L("Weight", "무게") + " " + fmtWt(r.bagKg) + " > " + L("limit", "한도") + " " + fmtWt(r.limitKg)) + "</span><b>+" + esc(fmtWt(r.overKg)) + "</b></li>";
       if (r.type === "weightUnknown") return "<li><span>" + esc(L("Weight not entered — limit is ", "무게 미입력 — 한도 ") + fmtWt(r.limitKg)) + "</span></li>";
       return "";
     }).join("") + "</ul>";

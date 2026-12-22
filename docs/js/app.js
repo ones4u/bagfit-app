@@ -120,7 +120,7 @@
     if (!t.checkedBags || !t.checkedBags.length) return "";
     var h = '<div class="table-wrap"><table><thead><tr><th>' + L("Checked baggage option", "위탁 수하물") + '</th><th>' + L("Max kg", "최대 무게") + "</th><th>" + L("Included", "포함") + "</th></tr></thead><tbody>";
     t.checkedBags.forEach(function (c) {
-      h += "<tr><td>" + esc(lb(c, "label")) + (c.maxPieces > 1 && lb(c, "label").indexOf("×") < 0 ? " ×" + c.maxPieces : "") + '</td><td class="num">' + (c.maxKg > 0 ? esc(fmtWt(c.maxKg)) : "–") + '</td><td>' + (c.included ? '<span class="badge ok">' + L("included", "포함") + "</span>" : '<span class="badge warn">' + L("paid", "유료") + "</span>") + "</td></tr>";
+      h += "<tr><td>" + esc(lb(c, "label")) + '</td><td class="num">' + (c.maxKg > 0 ? esc(fmtWt(c.maxKg)) : "–") + '</td><td>' + (c.included ? '<span class="badge ok">' + L("included", "포함") + "</span>" : '<span class="badge warn">' + L("paid", "유료") + "</span>") + "</td></tr>";
     });
     return h + "</tbody></table></div>";
   }

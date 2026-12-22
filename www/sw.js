@@ -1,5 +1,5 @@
 /* BagFit service worker — offline-first app shell (cache-first, network fallback). */
-const CACHE = "bagfit-v1.0.3";
+const CACHE = "bagfit-v1.0.4";
 const ASSETS = [
   "./",
   "./index.html",
